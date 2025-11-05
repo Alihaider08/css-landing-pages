@@ -1,0 +1,73 @@
+/* @font-face {
+    font-family: myfont;
+    src: url(Gilroylight.ttf);
+} */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: helvetica;
+    /* font-family: myfont; */
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+#main{
+    height: 100%;
+    width: 100%;
+   
+}
+#nav{
+    
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 60px;
+    
+}
+#nav-part1{
+    display: flex;
+    justify-content: space-between;
+    width: 45%;
+    
+}
+#nav-part2{
+    display: flex;
+    justify-content: space-between;
+    width: 30%;
+}
+#nav h3{
+    font-size: 18px;
+    font-weight: 550;
+    line-height: 25px;
+}
+#nav h2{
+    font-size: 18px;
+    font-weight: 550;
+}
+#nav h4{
+    font-size: 18px;
+    font-weight: 550;
+}
+#content{
+    padding: 50px 60px;
+    margin-top: 25px;
+}
+#content h3{
+    font-size: 20px;
+    font-weight: 600;
+}
+#content h1{
+    font-size: 140px;
+    font-weight: 500;
+    line-height: 130px;
+    margin-top: 40px;
+    letter-spacing: -6px;
+}
+
+
+
+

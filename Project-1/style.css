@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+
+}
+nav{
+    height: 100px;
+    width: 100%;
+    /* background-color: red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 30px;
+
+}
+
+#nav-part1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+}
+#nav-part1 h3{
+    font-size: 15px;
+    font-weight: 500;
+    border: 1.5px solid black;
+    padding: 5px 8px;
+    border-radius: 50px;
+}
+#nav-part2 h1{
+    font-size: 20px;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+#nav-part3 button{
+    padding: 5px 8px;
+    border-radius: 50px;
+    border: 1px solid black;
+    font-size: 15px;
+    font-weight: 500;
+    background-color: white;
+}
+#nav-part3 #btn2{
+    background-color: orangered;
+    color: white;
+    border: none;
+}
+
+#main>h1{
+    font-size: 130px;
+    font-weight: 500;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    /* background-color: red; */
+    width: 100%;
+    text-align: center;
+    
+    
+}
+img{
+    height: 350px;
+    width: 300px;
+    object-fit: cover;
+    /* object-position: top; */
+    border-radius: 20px;
+    position: absolute;
+    top: 50%;
+     left: 50%;
+    transform: translate(-50%,-50%);
+
+}
+#img1{
+    transform: translate(-50%,-50%) rotate(-30deg);
+
+}
+#img2{
+    transform: translate(-50%,-50%) rotate(-20deg);
+
+}
+#img3{
+    transform: translate(-50%,-50%) rotate(-10deg);
+
+}
+#img4{
+    transform: translate(-50%,-50%) ;
+
+}
+
+h5{
+    font-size:15px;
+    font-weight: 500;
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+}
+
+#bottom-right{
+    width: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    position: absolute;
+    bottom: 30px;
+    right: 20px;
+    gap: 10px;
+
+}
+ 
